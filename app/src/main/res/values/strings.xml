@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AetherTune</string>
+    <string name="tile_fps">FPS</string>
+    <string name="channel_name">Serviço AetherTune</string>
+    <string name="channel_desc">Mantém perfis de jogo e o watchdog ativos</string>
+    <string name="notif_title">AetherTune ativo</string>
+    <string name="notif_text">Watchdog em segundo plano</string>
+</resources>
